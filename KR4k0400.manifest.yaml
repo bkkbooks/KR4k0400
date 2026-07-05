@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR4k0400_001.yaml, hash: 'sha256:38fa565ea6139b53c8964ae0096605a403a48c8aa98bf84a75da8061abede77e'}
+  - {seq: 1, filename: KR4k0400_001.yaml, hash: 'sha256:48b4eb808cca615c4d32a3ef9fb6953c5841098fb2f60fdea8a648a1b26c10be'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR4k0400_001.markers.yaml, hash: 'sha256:b32c7ede9ca5c42da8f667cc0485617672f6c668040125279124d7dcdfb53469'}
+  - {seq: 1, role: markers, filename: assets/KR4k0400_001.markers.yaml, hash: 'sha256:4dfbc206a6592bd7c2b19e98554d895c931d578cabab4927650b76bea5bb8e61'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,7 +31,4 @@ table_of_contents:
   label: 周景式孝子傳
   type: section
   level: 1
-hash: sha256:5ea6ad8c9112abcf32a4f5f781b713052e1d760cf8e87ebf0e3501027ee35212
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:d9c659ddd7344634fb349b05b8af1bdbb60d5453e42c6aa077a7c8a1e6089fc4
