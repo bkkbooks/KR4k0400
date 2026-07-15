@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR4k0400/v1
 canonical_location: https://kanripo.org/bkk/KR4k0400/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 孝子傳
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR4k0400_001.yaml, hash: 'sha256:48b4eb808cca615c4d32a3ef9fb6953c5841098fb2f60fdea8a648a1b26c10be'}
+  - {seq: 1, filename: KR4k0400_001.yaml, hash: 'sha256:38fa565ea6139b53c8964ae0096605a403a48c8aa98bf84a75da8061abede77e'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR4k0400_001.markers.yaml, hash: 'sha256:4dfbc206a6592bd7c2b19e98554d895c931d578cabab4927650b76bea5bb8e61'}
+  - {seq: 1, role: markers, filename: assets/KR4k0400_001.markers.yaml, hash: 'sha256:60ebba808fb1d99983457adee1406daa47cdf7e5f1dc707a898b74fc269736bf'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,4 +31,7 @@ table_of_contents:
   label: 周景式孝子傳
   type: section
   level: 1
-hash: sha256:d9c659ddd7344634fb349b05b8af1bdbb60d5453e42c6aa077a7c8a1e6089fc4
+hash: sha256:958956a346894d5d9da36aeb3504bff900422b00192f5dd330bd8598d91ead5e
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
